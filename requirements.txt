@@ -1,0 +1,10 @@
+# EnvirologApp ML Forecasting System — Requirements
+# Install with:  pip install -r requirements.txt
+
+pandas>=2.1.0
+numpy>=1.26.0
+xgboost>=2.0.0
+scikit-learn>=1.4.0
+joblib>=1.3.0
+
+
